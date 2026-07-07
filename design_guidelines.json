@@ -1,0 +1,154 @@
+{
+  "theme_archetype": "Archetype 3 (Pastel & Soft) + Premium Utility - Light Theme",
+  "design_philosophy": "Imagine if Apple designed Duolingo for students discovering their future. The landing page must feel deeply human, hopeful, and premium. Heavy reliance on beautiful whitespace, subtle warm pastel gradients, soft tactile shadows, rounded shapes, and tiny, deliberate framer-motion micro-interactions. Avoid corporate SaaS templates entirely.",
+  "colors": {
+    "background": "#FDFCF9",
+    "surface": "#FFFFFF",
+    "text_primary": "#111827",
+    "text_secondary": "#4B5563",
+    "brand_dark": "#1F2937",
+    "brand_accent": "#FDE68A",
+    "gradients": {
+      "hero_blob": "bg-gradient-to-tr from-rose-100 via-indigo-100 to-amber-50",
+      "card_hover": "hover:bg-gradient-to-br hover:from-white hover:to-indigo-50/50",
+      "comparison_bad": "bg-gradient-to-br from-gray-50 to-gray-100",
+      "comparison_good": "bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50"
+    }
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Figtree",
+    "rules": {
+      "h1": "text-5xl sm:text-6xl lg:text-7xl tracking-tighter leading-[1.1] font-medium text-gray-900",
+      "h2": "text-4xl sm:text-5xl tracking-tight leading-tight font-medium text-gray-900",
+      "h3": "text-2xl sm:text-3xl tracking-tight font-medium",
+      "body": "text-lg text-gray-600 leading-relaxed",
+      "eyebrow": "text-sm uppercase tracking-[0.2em] font-semibold text-indigo-500 mb-4 block"
+    }
+  },
+  "surfaces": {
+    "glass": "bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_rgba(0,0,0,0.04)]",
+    "card_soft": "bg-white rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-md transition-all duration-500",
+    "chat_bubble_ai": "bg-indigo-50 text-gray-900 rounded-3xl rounded-tl-sm px-6 py-4 shadow-sm",
+    "chat_bubble_user": "bg-gray-900 text-white rounded-3xl rounded-tr-sm px-6 py-4 shadow-sm"
+  },
+  "layout": {
+    "container": "max-w-7xl mx-auto px-6 lg:px-8",
+    "section_spacing": "py-24 md:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "entrance_spring": {
+      "initial": { "y": 40, "opacity": 0 },
+      "animate": { "y": 0, "opacity": 1 },
+      "transition": { "type": "spring", "stiffness": 100, "damping": 20 }
+    },
+    "stagger_children": {
+      "transition": { "staggerChildren": 0.1 }
+    },
+    "hover_card": {
+      "whileHover": { "y": -5, "scale": 1.01 }
+    }
+  },
+  "components_strategy": {
+    "button_primary": "rounded-full bg-gray-900 text-white px-8 py-4 font-medium hover:bg-gray-800 hover:scale-105 transition-all shadow-lg shadow-gray-900/20 data-[testid]:true",
+    "button_secondary": "rounded-full bg-white text-gray-900 px-8 py-4 font-medium border border-gray-200 hover:border-gray-300 hover:bg-gray-50 transition-all data-[testid]:true",
+    "pill_badge": "inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm font-medium bg-white border border-gray-100 shadow-sm text-gray-600",
+    "icons": "Use @phosphor-icons/react with weight=\"duotone\" for a premium, friendly illustrative look."
+  },
+  "page_sections": [
+    {
+      "id": "hero",
+      "description": "Massive headline 'Discover who you're becoming. Not just what you should study.' Pill badge subheadline. Two CTAs. The background should have a massive, slow-moving blurred gradient blob. The visual side should feature a floating collage of 3D pastel shapes and chat UI abstractions showing Kai.",
+      "layout": "grid-cols-1 lg:grid-cols-2 with generous gap, vertically centered."
+    },
+    {
+      "id": "how-it-works",
+      "description": "Three cards: 1) Discover yourself, 2) Understand your strengths, 3) Grow with Kai. Use the 'Bento Mode A' or a flex row. Each card gets a distinct pastel gradient hover effect and a large duotone Phosphor icon acting as an illustration.",
+      "layout": "grid-cols-1 md:grid-cols-3 gap-8"
+    },
+    {
+      "id": "meet-kai",
+      "description": "Large full-width section with a glassmorphism chat UI container. Show example conversations with Kai (AI coaching, recommendations, university prep). Use 'chat_bubble_ai' and 'chat_bubble_user' surface styles. Make it look like Apple Messages but styled for Tareeq.",
+      "layout": "Centered narrow container for the chat interface, wide container for the section background."
+    },
+    {
+      "id": "journey-timeline",
+      "description": "Interactive Journey Timeline: COMPASS ✓ → Deep Dive → Skills Audit → Career Pulse → Future. Use a horizontal scrolling layout or a staggered vertical path with Framer Motion drawing the connecting lines.",
+      "layout": "Overflow-x-hidden, flex container or staggered grid."
+    },
+    {
+      "id": "comparison",
+      "description": "Everything becomes personal. Split comparison. Left (Without Tareeq): dull grays, single PDF report concept. Right (With Tareeq): vibrant, living UI, AI coach memory, resources. Use 'comparison_bad' and 'comparison_good' gradients.",
+      "layout": "grid-cols-1 md:grid-cols-2 gap-8"
+    },
+    {
+      "id": "features-grid",
+      "description": "12-item grid (AI Assessment, Career Compass, etc.). High density but clean. Each item uses a flat soft card with a prominent duotone icon.",
+      "layout": "grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6"
+    },
+    {
+      "id": "screenshots",
+      "description": "Beautiful mockups. Since we don't have actual app screenshots, build abstract UI representations using CSS/Framer motion. Create a 'dark mode' assessment card, a profile card, and a Kai journey card.",
+      "layout": "Bento grid (Tetris mode) mixing col-span-4 and col-span-8."
+    },
+    {
+      "id": "testimonials",
+      "description": "Grid of student, parent, and teacher testimonials using the provided portrait images. Warm, human quotes.",
+      "layout": "Masonry or staggered grid-cols-1 md:grid-cols-3"
+    },
+    {
+      "id": "faq",
+      "description": "Clean, minimalist accordion. Animate height with Framer Motion. Border-bottom only, no heavy boxes.",
+      "layout": "max-w-3xl mx-auto"
+    },
+    {
+      "id": "final-cta",
+      "description": "Massive rounded container with a vibrant, animated gradient background. Large typography: 'Ready to discover who you're becoming?'. Button: 'Start your Compass'.",
+      "layout": "py-32, text-center, enclosed in a rounded-[3rem] wrapper."
+    }
+  ],
+  "media_urls": [
+    {
+      "category": "hero_3d_abstract",
+      "url": "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHwzZCUyMGFic3RyYWN0JTIwcGFzdGVsJTIwZ3JhZGllbnQlMjBzaGFwZXMlMjBzb2Z0JTIwbGlnaHRpbmd8ZW58MHx8fHwxNzgzMzg2NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "3D pastel shapes, blue and white round illustration for hero floating asset"
+    },
+    {
+      "category": "hero_3d_abstract_secondary",
+      "url": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwyfHwzZCUyMGFic3RyYWN0JTIwcGFzdGVsJTIwZ3JhZGllbnQlMjBzaGFwZXMlMjBzb2Z0JTIwbGlnaHRpbmd8ZW58MHx8fHwxNzgzMzg2NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Pastel spheres on gradient background for feature cards or journey visual"
+    },
+    {
+      "category": "testimonial_student_1",
+      "url": "https://images.unsplash.com/photo-1662850886700-4ec19bd30d11?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHx5b3VuZyUyMHN0dWRlbnQlMjBwb3J0cmFpdCUyMG5hdHVyYWwlMjBsaWdodGluZyUyMHNtaWxpbmd8ZW58MHx8fHwxNzgzMzg2NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Young female student smiling"
+    },
+    {
+      "category": "testimonial_student_2",
+      "url": "https://images.unsplash.com/photo-1612203304476-2ed23c55b5b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwyfHx5b3VuZyUyMHN0dWRlbnQlMjBwb3J0cmFpdCUyMG5hdHVyYWwlMjBsaWdodGluZyUyMHNtaWxpbmd8ZW58MHx8fHwxNzgzMzg2NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Young female student in gray sweater"
+    },
+    {
+      "category": "testimonial_student_3",
+      "url": "https://images.unsplash.com/photo-1633112639964-f8c9d360dc75?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwzfHx5b3VuZyUyMHN0dWRlbnQlMjBwb3J0cmFpdCUyMG5hdHVyYWwlMjBsaWdodGluZyUyMHNtaWxpbmd8ZW58MHx8fHwxNzgzMzg2NTcwfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Young male student smiling"
+    },
+    {
+      "category": "testimonial_parent_teacher",
+      "url": "https://images.unsplash.com/photo-1758525862357-27fb39545240?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzh8MHwxfHNlYXJjaHwzfHxwYXJlbnQlMjB0ZWFjaGVyJTIwc3R1ZGVudCUyMG5hdHVyYWwlMjBtaW5pbWFsfGVufDB8fHx8MTc4MzM4NjU3MHww&ixlib=rb-4.1.0&q=85",
+      "description": "Teacher/parent helping student"
+    }
+  ],
+  "testing_attributes": {
+    "rule": "All interactive elements (buttons, links, accordion headers) and key informational elements MUST include a data-testid attribute in kebab-case format.",
+    "examples": ["data-testid=\"hero-cta-start\"", "data-testid=\"nav-link-features\"", "data-testid=\"faq-accordion-item-1\""]
+  },
+  "dependencies_to_install": [
+    "framer-motion",
+    "@phosphor-icons/react",
+    "clsx",
+    "tailwind-merge"
+  ]
+}
