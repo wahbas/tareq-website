@@ -13,7 +13,7 @@ import { FinalCta, Footer } from "./components/landing/FinalCta";
 
 function App() {
   return (
-    <main className="bg-[#FDFCF9] text-gray-900 font-body antialiased overflow-x-hidden">
+    <main className="bg-[#F4EEE3] text-[#2A2118] font-body antialiased overflow-x-hidden">
       <Nav />
       <Hero />
       <HowItWorks />

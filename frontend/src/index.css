@@ -4,18 +4,84 @@
 
 body {
     margin: 0;
-    font-family: "Figtree", -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: #fdfcf9;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--day-bg);
+    color: var(--day-ink);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
 
-.font-heading {
-    font-family: "Outfit", sans-serif;
+:root {
+    --night: #08051a;
+    --midnight: #100a24;
+    --dusk: #221248;
+    --violet: #6e48e4;
+    --violet-soft: #9d7ff0;
+    --lilac: #c8b6f0;
+    --sand: #f5eee6;
+    --paper: #f9f4ec;
+    --carbon: #14101f;
+    --carbon-soft: #2b2440;
+    --gold: #f4c660;
+    --gold-soft: #fde7a8;
+    --blush: #f2a8b3;
+    --mint: #6fe0c0;
+    --day-bg: #f4eee3;
+    --day-card: #fffcf6;
+    --day-elevated: #ffffff;
+    --day-inset: #efe7da;
+    --day-ink: #2a2118;
+    --day-ink-2: #5c5142;
+    --day-ink-3: #675d4e;
+    --day-line: rgba(43, 36, 28, 0.1);
+    --night-gradient: linear-gradient(180deg, #221248 0%, #100a24 38%, #08051a 100%);
+    --aurora: linear-gradient(135deg, #6e48e4 0%, #9d7ff0 35%, #f2a8b3 70%, #f4c660 100%);
+    --gold-gradient: linear-gradient(135deg, #f4c660 0%, #f5d57f 100%);
+    --violet-gradient: linear-gradient(135deg, #6e48e4 0%, #9d7ff0 100%);
+    --grad-warm: linear-gradient(95deg, #ff3d83 0%, #ff6b3d 55%, #ffa53d 100%);
 }
 
+.font-heading,
 .font-body {
-    font-family: "Figtree", sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-display {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-variation-settings: "SOFT" 100, "opsz" 144;
+}
+
+.font-question {
+    font-family: "DM Serif Display", Georgia, "Times New Roman", serif;
+    font-style: italic;
+}
+
+.text-grad-warm {
+    background: var(--grad-warm);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.bg-grad-warm {
+    background: var(--grad-warm);
+}
+
+.bg-night-gradient {
+    background: var(--night-gradient);
+}
+
+.bg-aurora {
+    background: var(--aurora);
+}
+
+.bg-violet-gradient {
+    background: var(--violet-gradient);
+}
+
+.bg-gold-gradient {
+    background: var(--gold-gradient);
 }
 
 code {

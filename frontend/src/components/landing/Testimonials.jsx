@@ -39,10 +39,10 @@ export const Testimonials = () => (
     <Container>
       <FadeIn className="max-w-2xl">
         <Eyebrow>Real journeys</Eyebrow>
-        <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-medium text-gray-900">
-          "This understands me."
+        <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-semibold text-[#2A2118]">
+          <span className="font-display font-medium text-grad-warm">"This understands me."</span>
         </h2>
-        <p className="mt-6 text-lg text-gray-600 leading-relaxed">
+        <p className="mt-6 text-lg text-[#5C5142] leading-relaxed">
           Students, parents and teachers — all finding their way with Kai.
         </p>
       </FadeIn>
@@ -52,14 +52,14 @@ export const Testimonials = () => (
           <FadeIn key={t.name + i} delay={(i % 3) * 0.1} className="break-inside-avoid">
             <figure
               data-testid={`testimonial-card-${i + 1}`}
-              className="bg-white rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-500 p-8"
+              className="bg-[#FFFCF6] rounded-[2rem] border border-[rgba(43,36,28,0.1)] shadow-sm hover:shadow-md transition-shadow duration-500 p-8"
             >
-              <blockquote className="text-gray-700 leading-relaxed">"{t.quote}"</blockquote>
+              <blockquote className="text-[#2A2118]/85 leading-relaxed">"{t.quote}"</blockquote>
               <figcaption className="mt-6 flex items-center gap-3">
                         <img src={t.img} alt={t.name} loading="lazy" className="w-11 h-11 rounded-full object-cover" />
                 <div>
-                  <p className="font-medium text-gray-900 text-sm">{t.name}</p>
-                  <p className="text-xs text-gray-400">{t.role}</p>
+                  <p className="font-medium text-[#2A2118] text-sm">{t.name}</p>
+                  <p className="text-xs text-[#675D4E]">{t.role}</p>
                 </div>
               </figcaption>
             </figure>

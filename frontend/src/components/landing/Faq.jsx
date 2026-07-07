@@ -31,18 +31,18 @@ const faqs = [
 ];
 
 const FaqItem = ({ faq, i, open, onToggle }) => (
-  <div className="border-b border-gray-100">
+  <div className="border-b border-[rgba(43,36,28,0.1)]">
     <button
       onClick={onToggle}
       data-testid={`faq-item-${i + 1}`}
       aria-expanded={open}
       className="w-full flex items-center justify-between gap-4 py-6 text-left group"
     >
-      <span className="font-heading text-lg font-medium text-gray-900 group-hover:text-indigo-600 transition-colors">
+      <span className="font-heading text-lg font-semibold text-[#2A2118] group-hover:text-[#6E48E4] transition-colors">
         {faq.q}
       </span>
       <motion.span animate={{ rotate: open ? 45 : 0 }} transition={{ duration: 0.25 }} className="shrink-0">
-        <Plus size={20} className="text-gray-400" />
+        <Plus size={20} className="text-[#675D4E]" />
       </motion.span>
     </button>
     <AnimatePresence initial={false}>
@@ -54,7 +54,7 @@ const FaqItem = ({ faq, i, open, onToggle }) => (
           transition={{ duration: 0.3, ease: "easeInOut" }}
           className="overflow-hidden"
         >
-          <p className="pb-6 text-gray-600 leading-relaxed max-w-2xl">{faq.a}</p>
+          <p className="pb-6 text-[#5C5142] leading-relaxed max-w-2xl">{faq.a}</p>
         </motion.div>
       )}
     </AnimatePresence>
@@ -69,14 +69,14 @@ export const Faq = () => {
         <div className="max-w-3xl mx-auto">
           <FadeIn className="text-center mb-12">
             <Eyebrow>Questions</Eyebrow>
-            <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-medium text-gray-900">
+            <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-semibold text-[#2A2118]">
               Good questions.
               <br />
-              Honest answers.
+              Honest <span className="font-display font-medium text-grad-warm">answers.</span>
             </h2>
           </FadeIn>
           <FadeIn delay={0.1}>
-            <div className="border-t border-gray-100">
+            <div className="border-t border-[rgba(43,36,28,0.1)]">
               {faqs.map((faq, i) => (
                 <FaqItem key={i} faq={faq} i={i} open={openIndex === i} onToggle={() => setOpenIndex(openIndex === i ? -1 : i)} />
               ))}

@@ -2,9 +2,9 @@ export const KAI_AVATAR = "https://customer-assets.emergentagent.com/job_discove
 
 export const ILLUSTRATIONS = {
   hero: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/55c2d27964159e6f3d5807ef90db833aaccfe3029794bf9ea54a3887dce1c6ac.png",
-  discover: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/f8a1cfa98c409f0a1793af85a77c761647ea50d5d4d18f2a57581087e80721cf.png",
-  compass: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/10036359e991f8587d768f3a6438b5acdf758677adf9177681b100916c4a5dfb.png",
-  grow: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/c539194f6d1fcc1c0c24daf315b8179e5cd4eb012cc29fed0f9e12e7586952d1.png",
+  discover: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/54a97bcfd849385089baa442e517ed5b1c4f4e28c251a5f39275c3fb53e3ceec.png",
+  compass: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/f583cd800be03b3fe668afa510a681af7ab4ba9449d74f12ebfcfbc0176c175c.png",
+  grow: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/701ee7ec6ab9377c49763164445f587d06b4d0febaccd8a6390d4f7a847b8b22.png",
   journey: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/1e91dd08f6c355f80532f62b3aafefefb1cb3e1bafce91c423b7b624a2788d23.png",
   learning: "https://static.prod-images.emergentagent.com/jobs/8c553647-0a0f-4a7c-974e-780c9aad68ae/images/fc5bd36bd60dfddee318245fc74179606f1adbbf064c349350f10d67cdb1e535.png",
 };

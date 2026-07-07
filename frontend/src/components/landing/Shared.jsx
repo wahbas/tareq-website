@@ -13,8 +13,8 @@ export const FadeIn = ({ children, delay = 0, y = 40, className = "", ...rest })
   </motion.div>
 );
 
-export const Eyebrow = ({ children }) => (
-  <span className="text-sm uppercase tracking-[0.2em] font-semibold text-indigo-500 mb-4 block">
+export const Eyebrow = ({ children, dark = false }) => (
+  <span className={`text-sm uppercase tracking-[0.2em] font-semibold mb-4 block ${dark ? "text-[#C8B6F0]" : "text-[#6E48E4]"}`}>
     {children}
   </span>
 );

@@ -31,15 +31,15 @@ export const Nav = () => {
         data-testid="main-nav"
         className={`max-w-6xl mx-auto flex items-center justify-between rounded-full px-5 sm:px-7 py-3 transition-all duration-500 ${
           scrolled
-            ? "bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_rgba(0,0,0,0.06)]"
+            ? "bg-[#FFFCF6]/80 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_rgba(34,18,72,0.08)]"
             : "bg-transparent border border-transparent"
         }`}
       >
         <a href="#top" data-testid="nav-logo" className="flex items-center gap-2.5">
-          <span className="w-8 h-8 rounded-full bg-gradient-to-tr from-rose-400 via-orange-300 to-indigo-300 shadow-lg shadow-rose-200/60 flex items-center justify-center">
-            <span className="w-2 h-2 rounded-full bg-white" />
+          <span className="w-8 h-8 rounded-full bg-aurora shadow-lg shadow-[#9D7FF0]/50 flex items-center justify-center">
+            <span className="w-2 h-2 rounded-full bg-[#F5EEE6]" />
           </span>
-          <span className="font-heading text-xl font-semibold tracking-tight text-gray-900">Tareeq</span>
+          <span className="font-heading text-xl font-bold tracking-tight text-[#2A2118]">Tareeq</span>
         </a>
 
         <div className="hidden md:flex items-center gap-8">
@@ -48,7 +48,7 @@ export const Nav = () => {
               key={l.href}
               href={l.href}
               data-testid={`nav-link-${l.href.slice(1)}`}
-              className="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors"
+              className="text-sm font-medium text-[#5C5142] hover:text-[#2A2118] transition-colors"
             >
               {l.label}
             </a>
@@ -59,7 +59,7 @@ export const Nav = () => {
           <a
             href="#final-cta"
             data-testid="nav-cta-start"
-            className="hidden sm:inline-flex rounded-full bg-gray-900 text-white px-5 py-2.5 text-sm font-medium hover:bg-gray-700 transition-colors shadow-lg shadow-gray-900/15"
+            className="hidden sm:inline-flex rounded-full bg-[#14101F] text-[#F5EEE6] px-5 py-2.5 text-sm font-medium hover:bg-[#2B2440] transition-colors shadow-lg shadow-[#14101F]/20"
           >
             Start your journey
           </a>
@@ -67,7 +67,7 @@ export const Nav = () => {
             data-testid="nav-mobile-toggle"
             aria-label="Toggle menu"
             onClick={() => setOpen(!open)}
-            className="md:hidden w-10 h-10 rounded-full bg-white border border-gray-100 shadow-sm flex items-center justify-center text-gray-700"
+            className="md:hidden w-10 h-10 rounded-full bg-[#FFFCF6] border border-[rgba(43,36,28,0.1)] shadow-sm flex items-center justify-center text-[#2A2118]"
           >
             {open ? <X size={20} /> : <List size={20} />}
           </button>
@@ -81,14 +81,14 @@ export const Nav = () => {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             data-testid="nav-mobile-menu"
-            className="md:hidden max-w-6xl mx-auto mt-2 rounded-3xl bg-white/90 backdrop-blur-xl border border-white/60 shadow-xl p-6 flex flex-col gap-4"
+            className="md:hidden max-w-6xl mx-auto mt-2 rounded-3xl bg-[#FFFCF6]/95 backdrop-blur-xl border border-white/60 shadow-xl p-6 flex flex-col gap-4"
           >
             {links.map((l) => (
               <a
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="text-base font-medium text-gray-700 hover:text-gray-900"
+                className="text-base font-medium text-[#5C5142] hover:text-[#2A2118]"
               >
                 {l.label}
               </a>
@@ -96,7 +96,7 @@ export const Nav = () => {
             <a
               href="#final-cta"
               onClick={() => setOpen(false)}
-              className="rounded-full bg-gray-900 text-white px-5 py-3 text-center text-sm font-medium"
+              className="rounded-full bg-grad-warm text-white px-5 py-3 text-center text-sm font-semibold"
             >
               Start your journey
             </a>

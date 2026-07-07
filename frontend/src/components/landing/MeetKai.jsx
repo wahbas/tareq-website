@@ -51,24 +51,24 @@ const Bubble = ({ m, i }) => (
     className={`flex ${m.from === "user" ? "justify-end" : "justify-start"}`}
   >
     {m.card ? (
-      <div className="bg-white border border-indigo-100 rounded-3xl rounded-tl-sm px-6 py-5 shadow-sm max-w-[85%]">
-        <p className="text-sm font-semibold text-indigo-600 mb-2">{m.card.title}</p>
+      <div className="bg-white/[0.06] border border-[#9D7FF0]/30 rounded-3xl rounded-tl-sm px-6 py-5 max-w-[85%]">
+        <p className="text-sm font-semibold text-[#C8B6F0] mb-2">{m.card.title}</p>
         <ul className="space-y-1.5">
           {m.card.lines.map((l) => (
-            <li key={l} className="text-sm text-gray-600 flex items-start gap-2">
-              <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-rose-300 shrink-0" />
+            <li key={l} className="text-sm text-[#F5EEE6]/80 flex items-start gap-2">
+              <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#F4C660] shrink-0" />
               {l}
             </li>
           ))}
         </ul>
       </div>
     ) : m.from === "kai" ? (
-      <div className="bg-indigo-50 text-gray-900 rounded-3xl rounded-tl-sm px-6 py-4 shadow-sm max-w-[85%]">
+      <div className="bg-[#221248] text-[#F5EEE6] rounded-3xl rounded-tl-sm px-6 py-4 max-w-[85%]">
         <p className="text-[15px] leading-relaxed">{m.text}</p>
       </div>
     ) : (
-      <div className="bg-gray-900 text-white rounded-3xl rounded-tr-sm px-6 py-4 shadow-sm max-w-[80%]">
-        <p className="text-[15px] leading-relaxed">{m.text}</p>
+      <div className="bg-gold-gradient text-[#14101F] rounded-3xl rounded-tr-sm px-6 py-4 max-w-[80%]">
+        <p className="text-[15px] leading-relaxed font-medium">{m.text}</p>
       </div>
     )}
   </motion.div>
@@ -79,16 +79,23 @@ export const MeetKai = () => {
   const convo = conversations[active];
 
   return (
-    <section id="meet-kai" className="py-24 md:py-32 relative overflow-hidden">
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-indigo-50/40 to-transparent" />
-      <Container>
+    <section id="meet-kai" className="py-24 md:py-32 relative overflow-hidden bg-night-gradient">
+      <div className="absolute inset-0 pointer-events-none">
+        <motion.div
+          animate={{ x: [0, 50, -30, 0], y: [0, -30, 20, 0] }}
+          transition={{ duration: 26, repeat: Infinity, ease: "easeInOut" }}
+          className="absolute -top-32 right-0 w-[30rem] h-[30rem] rounded-full bg-[#6E48E4]/25 blur-3xl"
+        />
+        <div className="absolute bottom-0 -left-32 w-[26rem] h-[26rem] rounded-full bg-[#F2A8B3]/10 blur-3xl" />
+      </div>
+      <Container className="relative">
         <FadeIn className="max-w-2xl mx-auto text-center">
-          <Eyebrow>Meet Kai</Eyebrow>
-          <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-medium text-gray-900">
+          <Eyebrow dark>Meet Kai</Eyebrow>
+          <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-semibold text-[#F5EEE6]">
             Not a chatbot.
-            <br />A guide who knows you.
+            <br />A guide who <span className="font-display font-medium text-[#F4C660]">knows you.</span>
           </h2>
-          <p className="mt-6 text-lg text-gray-600 leading-relaxed">
+          <p className="mt-6 text-lg text-[#F5EEE6]/70 leading-relaxed">
             Kai remembers your story — every strength, every doubt, every dream you've shared.
             So every answer she gives is really about <em>you</em>.
           </p>
@@ -105,8 +112,8 @@ export const MeetKai = () => {
                   data-testid={`kai-tab-${key}`}
                   className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium transition-all ${
                     active === key
-                      ? "bg-gray-900 text-white shadow-lg shadow-gray-900/15"
-                      : "bg-white text-gray-600 border border-gray-200 hover:border-gray-300"
+                      ? "bg-gold-gradient text-[#14101F] shadow-lg shadow-[#F4C660]/20"
+                      : "bg-white/[0.06] text-[#F5EEE6]/80 border border-white/10 hover:border-white/25"
                   }`}
                 >
                   <Icon size={16} weight="duotone" />
@@ -118,14 +125,14 @@ export const MeetKai = () => {
 
           <div
             data-testid="kai-chat-window"
-            className="bg-white/70 backdrop-blur-xl border border-white/60 shadow-[0_24px_80px_rgba(99,102,241,0.12)] rounded-[2rem] p-6 sm:p-8"
+            className="bg-white/[0.04] backdrop-blur-xl border border-white/10 shadow-[0_24px_80px_rgba(8,5,26,0.6)] rounded-[2rem] p-6 sm:p-8"
           >
-            <div className="flex items-center gap-3 pb-5 border-b border-gray-100 mb-6">
-              <img src={KAI_AVATAR} alt="Kai" className="w-10 h-10 rounded-full object-cover object-top bg-rose-100 shadow-md" />
+            <div className="flex items-center gap-3 pb-5 border-b border-white/10 mb-6">
+              <img src={KAI_AVATAR} alt="Kai" className="w-10 h-10 rounded-full object-cover object-top bg-[#FDE7A8] shadow-md" />
               <div>
-                <p className="font-semibold text-gray-900 text-sm">Kai</p>
-                <p className="text-xs text-emerald-500 flex items-center gap-1">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" /> Remembers 8 months of your journey
+                <p className="font-semibold text-[#F5EEE6] text-sm">Kai</p>
+                <p className="text-xs text-[#6FE0C0] flex items-center gap-1">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#6FE0C0]" /> Remembers 8 months of your journey
                 </p>
               </div>
             </div>
