@@ -1,55 +1,32 @@
-import { useEffect } from "react";
 import "@/App.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-import { HOME } from "@/constants/testIds";
-
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
-
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
-
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          data-testid={HOME.emergentLink}
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
+import { Nav } from "./components/landing/Nav";
+import { Hero } from "./components/landing/Hero";
+import { HowItWorks } from "./components/landing/HowItWorks";
+import { MeetKai } from "./components/landing/MeetKai";
+import { Journey } from "./components/landing/Journey";
+import { Comparison } from "./components/landing/Comparison";
+import { Features } from "./components/landing/Features";
+import { Screenshots } from "./components/landing/Screenshots";
+import { Testimonials } from "./components/landing/Testimonials";
+import { Faq } from "./components/landing/Faq";
+import { FinalCta, Footer } from "./components/landing/FinalCta";
 
 function App() {
   return (
-    <div className="App">
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
-        </Routes>
-      </BrowserRouter>
-    </div>
+    <main className="bg-[#FDFCF9] text-gray-900 font-body antialiased overflow-x-hidden">
+      <Nav />
+      <Hero />
+      <HowItWorks />
+      <MeetKai />
+      <Journey />
+      <Comparison />
+      <Features />
+      <Screenshots />
+      <Testimonials />
+      <Faq />
+      <FinalCta />
+      <Footer />
+    </main>
   );
 }
 

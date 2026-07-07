@@ -1,0 +1,66 @@
+import { FilePdf, X, Check } from "@phosphor-icons/react";
+import { Container, Eyebrow, FadeIn } from "./Shared";
+
+const withoutItems = ["One personality test", "A PDF report", "Filed away. Forgotten."];
+const withItems = [
+  "A living assessment that evolves",
+  "An AI coach who remembers you",
+  "Action plans that adapt weekly",
+  "Books, courses & videos picked for you",
+  "Answers for family conversations",
+  "Growth that compounds for years",
+];
+
+export const Comparison = () => (
+  <section className="py-24 md:py-32">
+    <Container>
+      <FadeIn className="max-w-2xl mx-auto text-center mb-16">
+        <Eyebrow>Everything becomes personal</Eyebrow>
+        <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-medium text-gray-900">
+          A test ends.
+          <br />A relationship grows.
+        </h2>
+      </FadeIn>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto items-stretch">
+        <FadeIn data-testid="comparison-without">
+          <div className="h-full rounded-[2rem] bg-gradient-to-br from-gray-50 to-gray-100 border border-gray-200 p-8 sm:p-10">
+            <div className="w-12 h-12 rounded-2xl bg-white border border-gray-200 flex items-center justify-center mb-6">
+              <FilePdf size={24} weight="duotone" className="text-gray-400" />
+            </div>
+            <h3 className="font-heading text-2xl font-medium text-gray-500">Without Tareeq</h3>
+            <p className="mt-2 text-sm text-gray-400">The old way of "career guidance"</p>
+            <ul className="mt-8 space-y-4">
+              {withoutItems.map((item) => (
+                <li key={item} className="flex items-center gap-3 text-gray-500">
+                  <X size={16} className="text-gray-300 shrink-0" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-10 text-sm italic text-gray-400">"You're an ENFP. Good luck out there."</p>
+          </div>
+        </FadeIn>
+
+        <FadeIn delay={0.15} data-testid="comparison-with">
+          <div className="h-full rounded-[2rem] bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 border border-indigo-100 p-8 sm:p-10 shadow-[0_24px_80px_rgba(99,102,241,0.15)]">
+            <div className="w-12 h-12 rounded-2xl bg-gradient-to-tr from-rose-400 via-orange-300 to-indigo-300 flex items-center justify-center mb-6 shadow-md">
+              <span className="w-3 h-3 rounded-full bg-white" />
+            </div>
+            <h3 className="font-heading text-2xl font-medium text-gray-900">With Tareeq</h3>
+            <p className="mt-2 text-sm text-indigo-500">A companion for who you're becoming</p>
+            <ul className="mt-8 space-y-4">
+              {withItems.map((item) => (
+                <li key={item} className="flex items-center gap-3 text-gray-800">
+                  <Check size={16} weight="bold" className="text-indigo-500 shrink-0" />
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="mt-10 text-sm italic text-gray-600">"Eight months in, and Kai still surprises me."</p>
+          </div>
+        </FadeIn>
+      </div>
+    </Container>
+  </section>
+);

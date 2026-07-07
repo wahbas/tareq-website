@@ -1,0 +1,71 @@
+import { PORTRAITS } from "../../lib/assets";
+import { Container, Eyebrow, FadeIn } from "./Shared";
+
+const testimonials = [
+  {
+    quote: "I took the Compass thinking it'd be another boring quiz. Three months later Kai still remembers that I hate memorizing but love figuring things out. It changed what I'm applying for.",
+    name: "Layla",
+    role: "Student, 17",
+    img: PORTRAITS.student1,
+  },
+  {
+    quote: "My daughter and I used to argue about her future. Kai gave us a shared language. Now we actually talk about it — calmly, with real information.",
+    name: "Omar",
+    role: "Parent",
+    img: PORTRAITS.adult,
+  },
+  {
+    quote: "The plans Kai builds are tiny and doable. I finished a design course, redesigned my school's app for fun, and now I know this is my thing.",
+    name: "Sara",
+    role: "Student, 16",
+    img: PORTRAITS.student2,
+  },
+  {
+    quote: "I recommend Tareeq to every student I counsel. It doesn't hand them an answer — it teaches them to understand themselves. That's the real skill.",
+    name: "Ms. Rania",
+    role: "School counselor",
+    img: PORTRAITS.adult,
+  },
+  {
+    quote: "I was 100% sure I'd do medicine because everyone said so. Kai never told me not to — it just kept asking better questions. Turns out I love biomedical engineering.",
+    name: "Yousef",
+    role: "Student, 18",
+    img: PORTRAITS.student3,
+  },
+];
+
+export const Testimonials = () => (
+  <section id="testimonials" className="py-24 md:py-32">
+    <Container>
+      <FadeIn className="max-w-2xl">
+        <Eyebrow>Real journeys</Eyebrow>
+        <h2 className="font-heading text-4xl sm:text-5xl tracking-tight leading-tight font-medium text-gray-900">
+          "This understands me."
+        </h2>
+        <p className="mt-6 text-lg text-gray-600 leading-relaxed">
+          Students, parents and teachers — all finding their way with Kai.
+        </p>
+      </FadeIn>
+
+      <div className="mt-16 columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+        {testimonials.map((t, i) => (
+          <FadeIn key={t.name + i} delay={(i % 3) * 0.1} className="break-inside-avoid">
+            <figure
+              data-testid={`testimonial-card-${i + 1}`}
+              className="bg-white rounded-[2rem] border border-gray-100 shadow-sm hover:shadow-md transition-shadow duration-500 p-8"
+            >
+              <blockquote className="text-gray-700 leading-relaxed">"{t.quote}"</blockquote>
+              <figcaption className="mt-6 flex items-center gap-3">
+                        <img src={t.img} alt={t.name} loading="lazy" className="w-11 h-11 rounded-full object-cover" />
+                <div>
+                  <p className="font-medium text-gray-900 text-sm">{t.name}</p>
+                  <p className="text-xs text-gray-400">{t.role}</p>
+                </div>
+              </figcaption>
+            </figure>
+          </FadeIn>
+        ))}
+      </div>
+    </Container>
+  </section>
+);
